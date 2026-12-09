@@ -1,5 +1,12 @@
 ИСТОЧНИКИ И МАТЕРИАЛЫ
 
+Сайт адаптирован на основе шаблона Cleanfolio Minimal.
+Автор шаблона: Raj Shekhar.
+https://github.com/rjshkhr/cleanfolio-minimal
+Исходный коммит: f93959147928e9e3239db3d5f56e7570e3c6fedd.
+HTML и CSS взяты из оригинала; полный CSS сохранён в styles.css.
+Лицензия MIT сохранена без изменений в LICENSE в корне сайта.
+
 Профиль автора:
 https://github.com/Acerman-LoxneZZZ
 
