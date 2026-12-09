@@ -1,0 +1,42 @@
+ИСТОЧНИКИ И МАТЕРИАЛЫ
+
+Профиль автора:
+https://github.com/Acerman-LoxneZZZ
+
+FARO — демонстрационный сайт пиццерии:
+https://github.com/Acerman-LoxneZZZ/pizza
+Описание возможностей взято из README репозитория.
+На сайте-визитке проект представлен как демонстрационный.
+
+Скриншот FARO, сохранённый в assets/faro.jpg:
+https://github.com/Acerman-LoxneZZZ/My_Ancet/blob/main/public/assets/images/faro-original.jpg
+
+Wordflow — приложение с английскими карточками:
+Описание проекта:
+https://github.com/Acerman-LoxneZZZ/My_Ancet/blob/main/src/content/portfolio.ts
+Доступное демо:
+https://acerman-loxnezzz.github.io/My_Ancet/demos/wordflow/
+Скриншот, сохранённый в assets/wordflow.jpg, сделан с доступного демо
+https://acerman-loxnezzz.github.io/My_Ancet/demos/wordflow/
+при ширине окна 1080 пикселей. Это реальный интерфейс приложения.
+Отдельный репозиторий EnCard возвращал 404 при проверке, поэтому ссылка
+на него в сайт не включена. Вместо него используется доступное демо.
+
+Скриншоты воспроизводятся из GitHub автора по его разрешению в переписке.
+
+3D-модель Pizza, видимая на скриншоте FARO:
+Автор: Rigsters.
+Лицензия: Creative Commons Attribution 4.0 International (CC BY 4.0).
+https://sketchfab.com/3d-models/pizza-40d50989fec1460f8838b608d999ccd0
+https://creativecommons.org/licenses/by/4.0/
+В проекте FARO модель адаптирована: удалена доска, нормализована геометрия,
+обработана текстура. Файл модели в сайт-визитку не включён.
+Сведения об авторстве сохранены в этом файле и в assets/SOURCES.txt.
+
+Manrope — локально сохранённый шрифт, SIL Open Font License 1.1:
+https://fonts.google.com/specimen/Manrope
+Файлы WOFF2 получены через официальный Google Fonts CSS API:
+https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap
+Текст лицензии сохранён в assets/Manrope-LICENSE.txt.
+
+Картинка share.jpg — скриншот первого экрана созданного сайта-визитки.
